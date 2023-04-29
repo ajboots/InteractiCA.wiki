@@ -6,6 +6,7 @@ Looking for something specific? Navigate through the different sections below:
 - [Running InteractiCA](#running-interactica)
 - [InteractiCA Project Structure](#interactica-project-structure)
 - [Creating New Pages](#creating-new-pages)
+- [Creating New P5JS Sketches](#creating-new-p5js-sketches)
 
 ## Setting Up Your Development Environment
 
@@ -20,4 +21,9 @@ Looking for something specific? Navigate through the different sections below:
 
 
 ## Creating New Pages
+
+
+
+## Creating New P5JS Sketches
+
 
