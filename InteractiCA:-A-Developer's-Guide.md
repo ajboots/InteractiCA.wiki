@@ -1,5 +1,3 @@
-# InteractiCA: A Developer's Guide
-
 This guide details how to setup, test, run, and continue to develop parts of InteractiCA.
 
 Looking for something specific? Navigate through the different sections below:
