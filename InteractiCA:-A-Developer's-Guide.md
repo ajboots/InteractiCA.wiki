@@ -4,7 +4,7 @@ Looking for something specific? Navigate through the different sections below:
 
 - [Setting Up Your Development Environment](#setting-up-your-development-environment)
 - [Running InteractiCA](#running-interactica)
-- [Developing InteractiCA](#developing-interactica)
+- [InteractiCA Project Structure](#interactica-project-structure)
 - [Creating New Pages](#creating-new-pages)
 
 ## Setting Up Your Development Environment
@@ -15,7 +15,7 @@ Looking for something specific? Navigate through the different sections below:
 
 
 
-## Developing InteractiCA
+## InteractiCA Project Structure
 
 
 
