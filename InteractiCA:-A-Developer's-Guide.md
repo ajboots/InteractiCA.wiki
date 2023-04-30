@@ -68,7 +68,7 @@ You may notice that our project has both integrated P5JS Sketches and those host
 
 To add a new integrated P5JS sketch, first add the relevant file to contain that sketch. We recommend that you add this file into `/InteractiCA/docs/js/sketches`, for consistency. You have use one of the other sketches as a template for creating this file. Overall, you will need to create a function within the file acting as the sketch and a line `var  {name} = new  p5({sketch-object}, {css-container-id});`, replacing the relevant information within the curly brackets.
 
-Finally, you can add the relevant imports to the file you want to add this sketch to:
+Finally, you can add the relevant imports to the top of the html file you want to add this sketch to:
 
 - `<script  src="https://cdn.jsdelivr.net/npm/p5@1.6.0/lib/p5.js"></script>  <!-- for p5.js library-->`  
 - `<script  src="../js/sketches/{your-sketch-file-name}"></script>`
