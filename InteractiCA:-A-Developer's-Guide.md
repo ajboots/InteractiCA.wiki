@@ -71,4 +71,4 @@ To add a new integrated P5JS sketch, first add the relevant file to contain that
 Finally, you can add the relevant imports to the file you want to add this sketch to:
 
 - `<script  src="https://cdn.jsdelivr.net/npm/p5@1.6.0/lib/p5.js"></script>  <!-- for p5.js library-->`  
-- ` <script  src="../js/sketches/{your-sketch-file-name}"></script>`
+- `<script  src="../js/sketches/{your-sketch-file-name}"></script>`
